@@ -13,7 +13,7 @@
 <tr>
 <td><a href="http://www.fox-toolkit.org">FOX</a></td>
 <td>LGPL3</td>
-<td>1.7.41</td>
+<td>1.7.46</td>
 <td>Required</td>
 <td>--fox-prefix=<i>/usr</i></td>
 <td><a href="https://aur.archlinux.org/packages/fox-devel">fox-devel</a></td>
