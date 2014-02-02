@@ -3,6 +3,8 @@ Goggles Music Manager currently supports cover art in the following way:
 * Embedded in the music file.
 * Separate image file on disk.
 
+***
+
 **Embedded in the music file**
 
 Currently Goggles Music Manager supports cover art embedded in the following formats:
@@ -13,6 +15,8 @@ Currently Goggles Music Manager supports cover art embedded in the following for
 
 It can read embedded cover art in _jpeg_, _png_, _bmp_ or _gif_ format.
 If no embedded image is found, it will look for a separate file on disk.
+
+***
 
 **Separate File**
 
