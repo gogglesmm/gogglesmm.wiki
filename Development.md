@@ -24,7 +24,7 @@
 <tr>
 <td><a href="http://sqlite.org">sqlite3</a></td>
 <td>Public Domain</td>
-<td>>= 3.6.3</td>
+<td>>= 3.6.19</td>
 <td>Required</td>
 <td>--sqlite-prefix=<i>/usr</i></td>
 <td><a href="https://www.archlinux.org/packages/extra/x86_64/sqlite/">sqlite</a></td>
