@@ -121,17 +121,6 @@
 </tr>
 
 <tr>
-<td><a href="http://xmlsoft.org/">libxml2</a></td>
-<td>MIT License</td>
-<td></td>
-<td>Optional</td>
-<td></td>
-<td><a href="https://www.archlinux.org/packages/extra/x86_64/libxml2">libxml2</a></td>
-<td><a href="https://launchpad.net/ubuntu/+source/libxml2">libxml2-dev</a></td>
-<td><a href="https://apps.fedoraproject.org/packages/libxml2-devel">libxml2-devel</a></td>
-</tr>
-
-<tr>
 <td><a href="http://www.freedesktop.org/wiki/Software/PulseAudio">pulse</a></td>
 <td>LGPL 2.1+/td>
 <td>> 1.0</td>
