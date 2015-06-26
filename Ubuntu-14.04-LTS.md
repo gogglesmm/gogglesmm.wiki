@@ -1,5 +1,4 @@
-###  Building Goggles Music Manager on Ubuntu 14.04 LTS
-
+Building Goggles Music Manager on Ubuntu 14.04 LTS
 
 1. Install build tools and header files for FOX
 
