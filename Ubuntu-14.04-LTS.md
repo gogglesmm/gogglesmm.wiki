@@ -13,9 +13,9 @@ Building Goggles Music Manager on Ubuntu 14.04 LTS
 
 2. Download, Build and Install FOX-1.7
 
-    > wget ftp://ftp.fox-toolkit.org/pub/fox-1.7.51.tar.gz  
-    > tar xvf fox-1.7.51.tar.gz  
-    > cd fox-1.7.51/  
+    > wget ftp://ftp.fox-toolkit.org/pub/fox-1.7.53.tar.gz  
+    > tar xvf fox-1.7.53.tar.gz  
+    > cd fox-1.7.53/  
 
     for 32 bit:
     > ./configure --enable-release --disable-static --enable-native --enable-opengl --enable-webp --enable-jp2 --prefix=/usr --libdir=/usr/lib/i386-linux-gnu  
@@ -44,9 +44,9 @@ Building Goggles Music Manager on Ubuntu 14.04 LTS
 
 4. Download, Build and Install gogglesmm (adjust version/ if necessary)
 
-    > wget https://github.com/gogglesmm/gogglesmm/archive/1.0.6.tar.gz  
-    > tar xvf gogglesmm-1.0.6.tar.gz  
-    > cd gogglesmm-1.0.6  
+    > wget https://github.com/gogglesmm/gogglesmm/archive/1.0.8.tar.gz  
+    > tar xvf gogglesmm-1.0.8.tar.gz  
+    > cd gogglesmm-1.0.8  
 
     for 32 bit:
     > ./configure --with-faad --without-oss --libdir=/usr/lib/i386-linux-gnu  
